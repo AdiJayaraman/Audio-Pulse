@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    overflow: hidden; /* Hide scrollbars */
+    background-color: #000;
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+}
+
+#overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 10; /* Sit on top of the 3D canvas */
+    background: rgba(0, 0, 0, 0.8);
+    padding: 40px;
+    border: 1px solid #00ffcc;
+    border-radius: 10px;
+}
+
+h1 {
+    font-size: 3rem;
+    color: #00ffcc;
+    text-shadow: 0 0 10px #00ffcc;
+}
+
+button {
+    background: transparent;
+    color: #00ffcc;
+    border: 1px solid #00ffcc;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00ffcc;
+    color: black;
+}
+
+/* Hide the default audio player */
+#audio {
+    display: none;
+}

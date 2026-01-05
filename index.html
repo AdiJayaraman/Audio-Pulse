@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibe-Coder | CSD Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="overlay">
+        <h1>VIBE CODER</h1>
+        <p>Select a mode to begin the visual experience</p>
+        
+        <div class="control-group">
+            <h3>Option 1: Play Music</h3>
+            <input type="file" id="audio-upload" accept="audio/*">
+            <button id="start-btn">Play Song</button>
+        </div>
+
+        <p>-- OR --</p>
+
+        <div class="control-group">
+            <h3>Option 2: Live Input</h3>
+            <button id="mic-btn" style="border-color: #ff0055; color: #ff0055;">Use Microphone</button>
+        </div>
+    </div>
+
+    <audio id="audio" controls style="display:none;"></audio>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
